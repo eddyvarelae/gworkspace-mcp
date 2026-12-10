@@ -1,0 +1,38 @@
+# OAuth secrets — NEVER commit
+credentials.json
+token*.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Claude / local config
+.claude/
+.mcp.json
+
+# User customizations (sample scripts that target one user's inbox)
+label_inbox*.py
+create_filters*.py
+generate_filters*.py
+mailFilters-*.xml
+
+# Raw email exports / business data
+Pending Tasks with Vendors/
+*.eml
+*.ics
+
+# Logs / temp
+*.log
+tmp/
+temp/
+
+# Local job inputs (invoices etc.)
+input/

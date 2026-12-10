@@ -1,0 +1,7 @@
+# Pinned <2 deliberately: mcp 2.x renamed FastMCP to MCPServer, and
+# gmail_mcp/server.py imports `from mcp.server.fastmcp import FastMCP`.
+# An unpinned >=1.2.0 resolves to 2.x today and the server dies on import.
+mcp>=1.2.0,<2
+google-api-python-client>=2.120.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
